@@ -21,7 +21,6 @@ TOOLS = [
     ("crosshair", "Nakhla Crosshair", "blazma-Crosshair", "ألعاب", "علامة تصويب خفيفة فوق أي لعبة، بأشكال", "جاهزة ومعاينة حية، وما تلمس ذاكرة اللعبة", "Crosshair overlay", "C++ · C#"),
     ("nt", "Nakhla NT", "blazma-nt", "مراقبة الشبكة", "الأجهزة المتصلة بشبكتك ومع مين تتكلم،", "والترافيك اللي يمشي بدون تشفير", "Network monitoring", "TypeScript · React"),
     ("sandbox", "Nakhla Sandbox", "Blazma-Sandbox", "تحليل الملفات المشبوهة", "يشغّل الملف المشبوه في بيئة معزولة، يراقب", "وش يسوي، ويطلع لك تقرير واضح بالعربي", "Malware analysis sandbox", "C# · .NET"),
-    ("animation", "Nakhla Animation", "blazma-Animation", "أنيميشن ثلاثي الأبعاد", "حرّك شخصيات ثلاثية الأبعاد أو اكتب الحركة", "بالعربي والذكاء الاصطناعي على جهازك يسويها", "3D character animation", "C# · Godot"),
 ]
 PALM_PATH = "M24 40V20M24 20L11 15M24 20L37 15M24 20L15 9M24 20L33 9M24 20L10 25M24 20L38 25"
 

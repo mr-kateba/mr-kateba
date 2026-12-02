@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="9 tools, free, no tracking, Arabic UI">
-  <title>9 tools, free, no tracking, Arabic UI</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110" role="img" aria-label="8 tools, free, no tracking, Arabic UI">
+  <title>8 tools, free, no tracking, Arabic UI</title>
   <rect x="0.5" y="0.5" width="899" height="109" rx="4" fill="#141416" stroke="#2B2B2F"/>
   <g font-family="'Segoe UI', 'Noto Sans Arabic', Tahoma, Arial, sans-serif">
     <text x="112.5" y="50" font-size="30" font-weight="700" fill="#F3F3F0" text-anchor="middle">AR</text>
@@ -13,7 +13,7 @@
     <text x="562.5" y="76" font-size="14" fill="#D4D4CF" text-anchor="middle">مجانية</text>
     <text x="562.5" y="95" font-size="11.5" fill="#6E6E69" text-anchor="middle">free</text>
     <line x1="450" y1="1" x2="450" y2="109" stroke="#2B2B2F"/>
-    <text x="787.5" y="50" font-size="30" font-weight="700" fill="#F5C518" text-anchor="middle">9</text>
+    <text x="787.5" y="50" font-size="30" font-weight="700" fill="#F5C518" text-anchor="middle">8</text>
     <text x="787.5" y="76" font-size="14" fill="#D4D4CF" text-anchor="middle">أدوات</text>
     <text x="787.5" y="95" font-size="11.5" fill="#6E6E69" text-anchor="middle">tools</text>
     <line x1="675" y1="1" x2="675" y2="109" stroke="#2B2B2F"/>
