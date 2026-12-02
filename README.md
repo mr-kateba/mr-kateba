@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/highlights.svg" width="100%" alt="6 tools · 100% free · no tracking · Arabic UI">
+  <img src="assets/highlights.svg" width="100%" alt="5 tools · 100% free · no tracking · Arabic UI">
 </p>
 
 <h2 align="center">أدوات نخلة · Nakhla Tools</h2>
@@ -22,7 +22,6 @@
 </p>
 <p align="center">
   <a href="https://github.com/mr-kateba/Blazma-Get"><img src="assets/cards/get.svg" width="49%" alt="Nakhla Get"></a>
-  <a href="https://github.com/mr-kateba/blazma-Crosshair"><img src="assets/cards/crosshair.svg" width="49%" alt="Nakhla Crosshair"></a>
 </p>
 
 <h2 align="center">التقنيات · Tech</h2>

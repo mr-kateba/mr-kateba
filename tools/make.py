@@ -18,7 +18,6 @@ TOOLS = [
     ("tweak", "Nakhla Tweak", "Blazma-Tweak", "تحسين ويندوز والرام", "100 تحسين ترجع بضغطة، فحص ذكي للجهاز،", "حذف التطبيقات الزايدة وبرامج بدء التشغيل", "Windows & RAM tweaks", "PowerShell · WPF"),
     ("cyber", "Nakhla Cyber", "Blazma-Cyber", "حماية دفاعية", "فحص الملفات والتنزيلات وبرامج بدء التشغيل", "والشبكة، بتقرير واضح بالعربي", "Defensive security for home PCs", "TypeScript · React"),
     ("get", "Nakhla Get", "Blazma-Get", "مدير تحميل", "مدير تحميل مجاني بواجهة عربية، بديل لـ IDM", "بدون كراك، ويحمّل أسرع بتقسيم الملف", "Download manager", "Kotlin"),
-    ("crosshair", "Nakhla Crosshair", "blazma-Crosshair", "ألعاب", "علامة تصويب خفيفة فوق أي لعبة، بأشكال", "جاهزة ومعاينة حية، وما تلمس ذاكرة اللعبة", "Crosshair overlay", "C++ · C#"),
 ]
 PALM_PATH = "M24 40V20M24 20L11 15M24 20L37 15M24 20L15 9M24 20L33 9M24 20L10 25M24 20L38 25"
 
