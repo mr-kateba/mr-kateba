@@ -19,12 +19,11 @@ TOOLS = [
     ("cyber", "Nakhla Cyber", "Blazma-Cyber", "حماية دفاعية", "فحص الملفات والتنزيلات وبرامج بدء التشغيل", "والشبكة، بتقرير واضح بالعربي", "Defensive security for home PCs", "TypeScript · React"),
     ("get", "Nakhla Get", "Blazma-Get", "مدير تحميل", "مدير تحميل مجاني بواجهة عربية، بديل لـ IDM", "بدون كراك، ويحمّل أسرع بتقسيم الملف", "Download manager", "Kotlin"),
 ]
-PALM_PATH = "M24 40V20M24 20L11 15M24 20L37 15M24 20L15 9M24 20L33 9M24 20L10 25M24 20L38 25"
+PALM_SVG = '<g fill="{fg}"><path d="M24 16.5 Q14 6 3 14.5 Q14 10.5 24 19.5 Z"/><path d="M 24 16.5 Q 34 6 45 14.5 Q 34 10.5 24 19.5 Z"/><path d="M24 16.5 Q18 3 8.5 4 Q18.5 8 24 18.5 Z"/><path d="M 24 16.5 Q 30 3 39.5 4 Q 29.5 8 24 18.5 Z"/><path d="M24 17.5 Q11 16 6 29 Q13 19.5 24 21 Z"/><path d="M 24 17.5 Q 37 16 42 29 Q 35 19.5 24 21 Z"/><path d="M23.2 17 Q21.5 8 25 2 Q27 10 25.6 17 Z"/><path d="M22.4 19 L25.6 19 L25 42 L20.4 42 Z"/></g><g stroke="{bg}" stroke-width="1.3"><path d="M20.8 25.5h6M20.8 30.5h6M20.4 35.5h6"/></g><rect x="15" y="42" width="16" height="2.8" fill="{fg}"/>'
 
 
 def palm(bg, fg):
-    return (f'<rect width="48" height="48" fill="{bg}"/><g fill="none" stroke="{fg}" stroke-width="3.4" stroke-linecap="square">'
-            f'<path d="{PALM_PATH}"/></g><rect x="20" y="40" width="8" height="2.5" fill="{fg}"/>')
+    return f'<rect width="48" height="48" fill="{bg}"/>' + PALM_SVG.format(bg=bg, fg=fg)
 
 
 def logo(tid, x, y, size):
