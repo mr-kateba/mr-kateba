@@ -96,6 +96,37 @@ def button():
     ]) + "\n"
 
 
+def launcher_button():
+    return "\n".join([
+        '<svg xmlns="http://www.w3.org/2000/svg" width="260" height="48" viewBox="0 0 260 48" role="img" aria-label="Nakhla launcher">',
+        "  <title>Nakhla launcher</title>",
+        f'  <rect x="0.5" y="0.5" width="259" height="47" rx="2" fill="{PANEL}" stroke="{LINE2}"/>',
+        f'  <g fill="none" stroke="{TX}" stroke-width="2"><path d="M228 14v13M222 22l6 6 6-6M220 33h16"/></g>',
+        f'  <text x="208" y="30" font-family="{FONT}" font-size="16" font-weight="700" fill="{TX}" text-anchor="end">\u0644\u0627\u0646\u0634\u0631 \u0646\u062e\u0644\u0629</text>',
+        "</svg>",
+    ]) + "\n"
+
+
+# Languages and frameworks the five tools are built with.
+TECH = [[("PowerShell", "#5391FE"), ("TypeScript", "#3178C6"), ("JavaScript", "#F7DF1E"), ("Kotlin", "#7F52FF")],
+        [("React", "#149ECA"), ("Electron", "#47848F"), ("WPF", "#512BD4"), ("Windows", "#0078D6")]]
+
+
+def tech():
+    parts = []
+    for r, row in enumerate(TECH):
+        ws = [50 + 10.4 * len(n) for n, _ in row]
+        x = (900 - sum(ws) - 12 * (len(ws) - 1)) / 2
+        for (n, c), w in zip(row, ws):
+            parts.append(f'    <g transform="translate({x:.1f},{28 + r * 52})">\n'
+                         f'      <rect width="{w:.1f}" height="40" rx="2" fill="{c}" fill-opacity="0.13" stroke="{c}" stroke-opacity="0.55"/>\n'
+                         f'      <rect x="15" y="15" width="10" height="10" fill="{c}"/>\n'
+                         f'      <text x="34" y="25.5" font-size="16" font-weight="600" fill="{TX}">{esc(n)}</text>\n    </g>')
+            x += w + 12
+    names = ", ".join(n for row in TECH for n, _ in row)
+    return frame(900, 148, names, f'  <g font-family="{FONT}">\n' + "\n".join(parts) + "\n  </g>")
+
+
 def highlights():
     cells = [("AR", "\u0648\u0627\u062c\u0647\u0629 \u0639\u0631\u0628\u064a\u0629", "Arabic UI"), ("0", "\u062a\u062a\u0628\u0639", "tracking"),
              ("100%", "\u0645\u062c\u0627\u0646\u064a\u0629", "free"), (str(len(TOOLS)), "\u0623\u062f\u0648\u0627\u062a", "tools")]
@@ -118,5 +149,7 @@ if __name__ == "__main__":
         write(os.path.join("cards", t[0] + ".svg"), card(t))
     write("banner.svg", banner())
     write("btn-site.svg", button())
+    write("btn-launcher.svg", launcher_button())
     write("highlights.svg", highlights())
+    write("tech.svg", tech())
     print("ok", len(TOOLS), "cards")

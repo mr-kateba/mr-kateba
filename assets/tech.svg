@@ -1,57 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-label="PowerShell, TypeScript, JavaScript, Kotlin, C++, C#, React, Electron, Godot, .NET, Windows">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-label="PowerShell, TypeScript, JavaScript, Kotlin, React, Electron, WPF, Windows">
+  <title>PowerShell, TypeScript, JavaScript, Kotlin, React, Electron, WPF, Windows</title>
   <rect x="0.5" y="0.5" width="899" height="147" rx="4" fill="#141416" stroke="#2B2B2F"/>
   <g font-family="'Segoe UI', 'Noto Sans Arabic', Tahoma, Arial, sans-serif">
-    <g transform="translate(56.8,28)">
+    <g transform="translate(144.8,28)">
       <rect width="154.0" height="40" rx="2" fill="#5391FE" fill-opacity="0.13" stroke="#5391FE" stroke-opacity="0.55"/>
       <rect x="15" y="15" width="10" height="10" fill="#5391FE"/>
       <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">PowerShell</text>
     </g>
-<g transform="translate(222.8,28)">
+    <g transform="translate(310.8,28)">
       <rect width="154.0" height="40" rx="2" fill="#3178C6" fill-opacity="0.13" stroke="#3178C6" stroke-opacity="0.55"/>
       <rect x="15" y="15" width="10" height="10" fill="#3178C6"/>
       <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">TypeScript</text>
     </g>
-<g transform="translate(388.8,28)">
+    <g transform="translate(476.8,28)">
       <rect width="154.0" height="40" rx="2" fill="#F7DF1E" fill-opacity="0.13" stroke="#F7DF1E" stroke-opacity="0.55"/>
       <rect x="15" y="15" width="10" height="10" fill="#F7DF1E"/>
       <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">JavaScript</text>
     </g>
-<g transform="translate(554.8,28)">
+    <g transform="translate(642.8,28)">
       <rect width="112.4" height="40" rx="2" fill="#7F52FF" fill-opacity="0.13" stroke="#7F52FF" stroke-opacity="0.55"/>
       <rect x="15" y="15" width="10" height="10" fill="#7F52FF"/>
       <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">Kotlin</text>
     </g>
-<g transform="translate(679.2,28)">
-      <rect width="81.2" height="40" rx="2" fill="#00599C" fill-opacity="0.13" stroke="#00599C" stroke-opacity="0.55"/>
-      <rect x="15" y="15" width="10" height="10" fill="#00599C"/>
-      <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">C++</text>
-    </g>
-<g transform="translate(772.4,28)">
-      <rect width="70.8" height="40" rx="2" fill="#9B6BFF" fill-opacity="0.13" stroke="#9B6BFF" stroke-opacity="0.55"/>
-      <rect x="15" y="15" width="10" height="10" fill="#9B6BFF"/>
-      <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">C#</text>
-    </g>
-<g transform="translate(150.2,80)">
+    <g transform="translate(212.4,80)">
       <rect width="102.0" height="40" rx="2" fill="#149ECA" fill-opacity="0.13" stroke="#149ECA" stroke-opacity="0.55"/>
       <rect x="15" y="15" width="10" height="10" fill="#149ECA"/>
       <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">React</text>
     </g>
-<g transform="translate(264.2,80)">
+    <g transform="translate(326.4,80)">
       <rect width="133.2" height="40" rx="2" fill="#47848F" fill-opacity="0.13" stroke="#47848F" stroke-opacity="0.55"/>
       <rect x="15" y="15" width="10" height="10" fill="#47848F"/>
       <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">Electron</text>
     </g>
-<g transform="translate(409.4,80)">
-      <rect width="102.0" height="40" rx="2" fill="#478CBF" fill-opacity="0.13" stroke="#478CBF" stroke-opacity="0.55"/>
-      <rect x="15" y="15" width="10" height="10" fill="#478CBF"/>
-      <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">Godot</text>
-    </g>
-<g transform="translate(523.4,80)">
-      <rect width="91.6" height="40" rx="2" fill="#512BD4" fill-opacity="0.13" stroke="#512BD4" stroke-opacity="0.55"/>
+    <g transform="translate(471.6,80)">
+      <rect width="81.2" height="40" rx="2" fill="#512BD4" fill-opacity="0.13" stroke="#512BD4" stroke-opacity="0.55"/>
       <rect x="15" y="15" width="10" height="10" fill="#512BD4"/>
-      <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">.NET</text>
+      <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">WPF</text>
     </g>
-<g transform="translate(627.0,80)">
+    <g transform="translate(564.8,80)">
       <rect width="122.8" height="40" rx="2" fill="#0078D6" fill-opacity="0.13" stroke="#0078D6" stroke-opacity="0.55"/>
       <rect x="15" y="15" width="10" height="10" fill="#0078D6"/>
       <text x="34" y="25.5" font-size="16" font-weight="600" fill="#F3F3F0">Windows</text>

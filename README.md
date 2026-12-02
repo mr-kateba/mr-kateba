@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://mr-kateba.github.io"><img src="assets/btn-site.svg" width="260" alt="mr-kateba.github.io"></a>
+  <a href="https://github.com/mr-kateba/blazma-launcher-releases/releases/latest"><img src="assets/btn-launcher.svg" width="260" alt="Nakhla launcher"></a>
 </p>
 
 <p align="center">
@@ -27,7 +28,7 @@
 <h2 align="center">التقنيات · Tech</h2>
 
 <p align="center">
-  <img src="assets/tech.svg" width="100%" alt="PowerShell · TypeScript · JavaScript · Kotlin · C++ · C# · React · Electron · .NET · Windows">
+  <img src="assets/tech.svg" width="100%" alt="PowerShell · TypeScript · JavaScript · Kotlin · React · Electron · WPF · Windows">
 </p>
 
 <p align="center">

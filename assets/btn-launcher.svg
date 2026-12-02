@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="48" viewBox="0 0 260 48" role="img" aria-label="Nakhla launcher">
+  <title>Nakhla launcher</title>
+  <rect x="0.5" y="0.5" width="259" height="47" rx="2" fill="#141416" stroke="#3A3A40"/>
+  <g fill="none" stroke="#F3F3F0" stroke-width="2"><path d="M228 14v13M222 22l6 6 6-6M220 33h16"/></g>
+  <text x="208" y="30" font-family="'Segoe UI', 'Noto Sans Arabic', Tahoma, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3F3F0" text-anchor="end">لانشر نخلة</text>
+</svg>
