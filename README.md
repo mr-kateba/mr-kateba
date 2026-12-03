@@ -1,36 +1,18 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="نخلة · Nakhla — أدوات ويندوز عربية، مجانية ومفتوحة المصدر">
+  <img src="assets/hero.svg" width="100%" alt="نخلة · Nakhla — أدوات ويندوز عربية، مجانية ومفتوحة المصدر">
 </p>
 
 <p align="center">
-  <a href="https://mr-kateba.github.io"><img src="assets/btn-site.svg" width="260" alt="mr-kateba.github.io"></a>
-  <a href="https://github.com/mr-kateba/blazma-launcher-releases/releases/latest"><img src="assets/btn-launcher.svg" width="260" alt="Nakhla launcher"></a>
+  <a href="https://github.com/mr-kateba/blazma-launcher-releases/releases/latest"><img src="assets/btn-launcher.svg" width="49%" alt="حمّل لانشر نخلة · Nakhla launcher"></a>
+  <a href="https://mr-kateba.github.io"><img src="assets/btn-site.svg" width="49%" alt="موقع أدوات نخلة · mr-kateba.github.io"></a>
 </p>
 
 <p align="center">
-  <img src="assets/highlights.svg" width="100%" alt="5 tools · 100% free · no tracking · Arabic UI">
-</p>
-
-<h2 align="center">أدوات نخلة · Nakhla Tools</h2>
-
-<p align="center">
-  <a href="https://github.com/mr-kateba/blazma-ai"><img src="assets/cards/ai.svg" width="49%" alt="Nakhla AI"></a>
-  <a href="https://github.com/mr-kateba/Blazma-Boost"><img src="assets/cards/boost.svg" width="49%" alt="Nakhla Boost"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/mr-kateba/Blazma-Tweak"><img src="assets/cards/tweak.svg" width="49%" alt="Nakhla Tweak"></a>
-  <a href="https://github.com/mr-kateba/Blazma-Cyber"><img src="assets/cards/cyber.svg" width="49%" alt="Nakhla Cyber"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/mr-kateba/Blazma-Get"><img src="assets/cards/get.svg" width="49%" alt="Nakhla Get"></a>
-</p>
-
-<h2 align="center">التقنيات · Tech</h2>
-
-<p align="center">
-  <img src="assets/tech.svg" width="100%" alt="PowerShell · TypeScript · JavaScript · Kotlin · React · Electron · WPF · Windows">
-</p>
-
-<p align="center">
-  <sub>كل أدوات نخلة مجانية، بدون حسابات وبدون تتبع · All Nakhla tools are free, with no accounts and no tracking</sub>
+  <img src="assets/section-tools.svg" width="100%" alt="الأدوات · Tools">
+  <a href="https://github.com/mr-kateba/blazma-ai"><img src="assets/rows/ai.svg" width="100%" alt="Nakhla AI"></a>
+  <a href="https://github.com/mr-kateba/Blazma-Boost"><img src="assets/rows/boost.svg" width="100%" alt="Nakhla Boost"></a>
+  <a href="https://github.com/mr-kateba/Blazma-Tweak"><img src="assets/rows/tweak.svg" width="100%" alt="Nakhla Tweak"></a>
+  <a href="https://github.com/mr-kateba/Blazma-Cyber"><img src="assets/rows/cyber.svg" width="100%" alt="Nakhla Cyber"></a>
+  <a href="https://github.com/mr-kateba/Blazma-Get"><img src="assets/rows/get.svg" width="100%" alt="Nakhla Get"></a>
+  <img src="assets/footer.svg" width="100%" alt="PowerShell · TypeScript · Kotlin · React · Electron · WPF · Windows — كل أدوات نخلة مجانية، بدون حسابات وبدون تتبع">
 </p>
