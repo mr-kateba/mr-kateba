@@ -30,8 +30,9 @@ TOOLS = [
     ("tweak", "Nakhla Tweak", "Blazma-Tweak", "ويندوز والرام", "100 تحسين لويندوز ترجع بضغطة، وفحص للجهاز وتنظيف لبدء التشغيل", "Reversible Windows and RAM tweaks", "PowerShell · WPF"),
     ("cyber", "Nakhla Cyber", "Blazma-Cyber", "حماية", "يفحص الملفات والروابط والشبكة، ويعطيك تقرير واضح بالعربي", "Defensive security for home PCs", "TypeScript · React"),
     ("get", "Nakhla Get", "Blazma-Get", "تحميل", "مدير تحميل مجاني بواجهة عربية، يقسّم الملف ويحمّل أسرع", "Free download manager, faster with split downloads", "Kotlin"),
+    ("motion", "Nakhla Motion", "nakhla-motion-releases", "أنيميشن", "حركة الإنسان من فيديو على شخصية ثلاثية الأبعاد، تعدّلها وتصدّرها للألعاب", "Motion capture from video onto 3D characters", "Rust · Tauri"),
 ]
-TECH = ["PowerShell", "TypeScript", "Kotlin", "React", "Electron", "WPF", "Windows"]
+TECH = ["PowerShell", "TypeScript", "Kotlin", "Rust", "React", "Electron", "WPF", "Windows"]
 
 PALM = ('<g fill="{fg}"><path d="M24 16.5 Q14 6 3 14.5 Q14 10.5 24 19.5 Z"/><path d="M 24 16.5 Q 34 6 45 14.5 Q 34 10.5 24 19.5 Z"/>'
         '<path d="M24 16.5 Q18 3 8.5 4 Q18.5 8 24 18.5 Z"/><path d="M 24 16.5 Q 30 3 39.5 4 Q 29.5 8 24 18.5 Z"/>'

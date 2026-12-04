@@ -14,5 +14,6 @@
   <a href="https://github.com/mr-kateba/Blazma-Tweak"><img src="assets/rows/tweak.svg" width="100%" alt="Nakhla Tweak"></a>
   <a href="https://github.com/mr-kateba/Blazma-Cyber"><img src="assets/rows/cyber.svg" width="100%" alt="Nakhla Cyber"></a>
   <a href="https://github.com/mr-kateba/Blazma-Get"><img src="assets/rows/get.svg" width="100%" alt="Nakhla Get"></a>
-  <img src="assets/footer.svg" width="100%" alt="PowerShell · TypeScript · Kotlin · React · Electron · WPF · Windows — كل أدوات نخلة مجانية، بدون حسابات وبدون تتبع">
+  <a href="https://github.com/mr-kateba/nakhla-motion-releases"><img src="assets/rows/motion.svg" width="100%" alt="Nakhla Motion"></a>
+  <img src="assets/footer.svg" width="100%" alt="PowerShell · TypeScript · Kotlin · Rust · React · Electron · WPF · Windows — كل أدوات نخلة مجانية، بدون حسابات وبدون تتبع">
 </p>
