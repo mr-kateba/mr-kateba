@@ -25,11 +25,11 @@ W = 1000
 
 # id, name, repo, category, one line (ar), english line, stack
 TOOLS = [
-    ("ai", "Nakhla AI", "blazma-ai", "ذكاء اصطناعي", "ذكاء اصطناعي يشتغل على جهازك، بدون اشتراك ومحادثاتك ما تطلع منه", "Local AI chat, device monitor and VS Code helper", "Electron · llama.cpp"),
-    ("boost", "Nakhla Boost", "Blazma-Boost", "ويندوز والألعاب", "أكثر من 200 برنامج تثبّتها بضغطة، مع تحسينات الألعاب وحرارة الجهاز", "One-click apps, game tweaks and live temperatures", "PowerShell · WPF"),
-    ("tweak", "Nakhla Tweak", "Blazma-Tweak", "ويندوز والرام", "100 تحسين لويندوز ترجع بضغطة، وفحص للجهاز وتنظيف لبدء التشغيل", "Reversible Windows and RAM tweaks", "PowerShell · WPF"),
-    ("cyber", "Nakhla Cyber", "Blazma-Cyber", "حماية", "يفحص الملفات والروابط والشبكة، ويعطيك تقرير واضح بالعربي", "Defensive security for home PCs", "TypeScript · React"),
-    ("get", "Nakhla Get", "Blazma-Get", "تحميل", "مدير تحميل مجاني بواجهة عربية، يقسّم الملف ويحمّل أسرع", "Free download manager, faster with split downloads", "Kotlin"),
+    ("ai", "Nakhla AI", "nakhla-ai", "ذكاء اصطناعي", "ذكاء اصطناعي يشتغل على جهازك، بدون اشتراك ومحادثاتك ما تطلع منه", "Local AI chat, device monitor and VS Code helper", "Electron · llama.cpp"),
+    ("boost", "Nakhla Boost", "nakhla-boost", "ويندوز والألعاب", "أكثر من 200 برنامج تثبّتها بضغطة، مع تحسينات الألعاب وحرارة الجهاز", "One-click apps, game tweaks and live temperatures", "PowerShell · WPF"),
+    ("tweak", "Nakhla Tweak", "nakhla-tweak", "ويندوز والرام", "100 تحسين لويندوز ترجع بضغطة، وفحص للجهاز وتنظيف لبدء التشغيل", "Reversible Windows and RAM tweaks", "PowerShell · WPF"),
+    ("cyber", "Nakhla Cyber", "nakhla-cyber", "حماية", "يفحص الملفات والروابط والشبكة، ويعطيك تقرير واضح بالعربي", "Defensive security for home PCs", "TypeScript · React"),
+    ("get", "Nakhla Get", "nakhla-get", "تحميل", "مدير تحميل مجاني بواجهة عربية، يقسّم الملف ويحمّل أسرع", "Free download manager, faster with split downloads", "Kotlin"),
     ("motion", "Nakhla Motion", "nakhla-motion-releases", "أنيميشن", "حركة الإنسان من فيديو على شخصية ثلاثية الأبعاد، تعدّلها وتصدّرها للألعاب", "Motion capture from video onto 3D characters", "Rust · Tauri"),
 ]
 TECH = ["PowerShell", "TypeScript", "Kotlin", "Rust", "React", "Electron", "WPF", "Windows"]
