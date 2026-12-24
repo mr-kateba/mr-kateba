@@ -55,11 +55,10 @@ def key(i, k):
 
 
 def hero():
-    b = (f'<rect width="1000" height="330" rx="30" fill="{ORANGE}"/>'
-         + t(500, 150, "جهازك تعبان؟ صلّحه.", 100, 900)
-         + t(500, 222, "سبع أدوات لويندوز، مجانية. كل زر تحت أداة.", 34, 500)
-         + t(500, 274, "Seven free Windows tools. Every key below is one of them. By kateba", 23, 500, rtl=False))
-    return svg(1000, 330, "نخلة: سبع أدوات لويندوز، مجانية · Nakhla: seven free Windows tools", b)
+    b = (f'<rect width="640" height="132" rx="22" fill="{ORANGE}"/>'
+         + t(320, 64, "جهازك تعبان؟ صلّحه.", 46, 900)
+         + t(320, 104, "سبع أدوات لويندوز، مجانية. كل زر تحت أداة.", 20, 500))
+    return svg(640, 132, "نخلة: سبع أدوات لويندوز، مجانية · Nakhla: seven free Windows tools", b)
 
 
 def bar(label, text, w, top, side):
